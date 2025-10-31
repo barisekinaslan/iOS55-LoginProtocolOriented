@@ -1,19 +1,18 @@
 //
-//  ViewController.swift
+//  MainViewController.swift
 //  LoginProtocolOriented
 //
 //  Created by Barış Ekin Aslan on 18.10.2025.
 //
 
+import Foundation
 import UIKit
 
-class ViewController: UIViewController {
-
+class MainViewController : UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
+        
+        view.backgroundColor = .gray
     }
 
-
 }
-
